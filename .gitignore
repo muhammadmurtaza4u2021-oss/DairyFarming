@@ -13,6 +13,12 @@
 # testing
 /coverage
 
+# testing
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
 # next.js
 /.next/
 /out/
@@ -32,9 +38,14 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
+
+# local tooling
+/.claude/
+/.cursorrules
 
 # typescript
 *.tsbuildinfo
